@@ -5,13 +5,13 @@ messy filders into catagories with one click.
 
 ## What it sorts
 
--Images (.jpg, .jpeg, .png, .gif, .webp)
--Videos (.mp4, .mov, .avi , .mkv)
--Documents(.pdf, .docx, .txt, .xlsx, .pptx)
--Audio (.mp3, .wav, .flac)
--Code (.py, .js, .html, .css)
--Archives (.zip, .rar, .7z)
--Installers (.exe, .msi, .dmg, .pkg, .msix)
+- Images (.jpg, .jpeg, .png, .gif, .webp)
+- Videos (.mp4, .mov, .avi , .mkv)
+- Documents(.pdf, .docx, .txt, .xlsx, .pptx)
+- Audio (.mp3, .wav, .flac)
+- Code (.py, .js, .html, .css)
+- Archives (.zip, .rar, .7z)
+- Installers (.exe, .msi, .dmg, .pkg, .msix)
 
 ## How to use
 
